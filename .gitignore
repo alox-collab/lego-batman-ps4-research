@@ -1,0 +1,42 @@
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Editors
+.vscode/
+.idea/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Build and temporary output
+build/
+dist/
+out/
+temp/
+cache/
+
+# Local research data
+private-notes/
+local-data/
+
+# Archives and large local files
+*.zip
+*.7z
+*.rar
+*.iso
+
+# Operating system files
+.DS_Store
