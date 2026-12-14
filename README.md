@@ -1,10 +1,6 @@
 # lego-batman-ps4-research
 independent community research investigaing the technical feasibility of adapting LEGO batman: Legacy of the Dark Knight for PlayStation 4. unofficial research project.
 
-LEGO Batman: Legacy of the Dark Knight — PS4 Research
-
-An Independent Community Research Project
-
 About
 
 This repository is an independent research initiative exploring the technical feasibility of adapting LEGO Batman: Legacy of the Dark Knight for the PlayStation 4 platform.
