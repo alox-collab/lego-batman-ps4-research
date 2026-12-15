@@ -15,7 +15,7 @@
 | Launch platforms | PS5, Xbox Series X\|S and PC (Steam and Epic Games Store); a Switch 2 version later | [Reported] (Gematsu, citing the announcement) |
 | PS4 or Xbox One version | Not mentioned in any source I read | [Observation] (absence of evidence, not proof) |
 | Release date | Gematsu reports 29 May 2026 (72-hour early access for the Deluxe Edition from 26 May). The Steam page lists 22 May 2026. These dates differ and were not reconciled. | [Reported], conflicting |
-| Game engine | Not stated in any source I read | [Observation] |
+| Game engine | Unreal Engine 5, version not stated (Epic's developer interview and Creative Bloq; neither names Nanite or Lumen) | [Confirmed] |
 | Copy protection | The Steam page says the game uses Denuvo Anti-Tamper third-party DRM | [Confirmed] (Steam page) |
 
 ## 2. PC System Requirements
@@ -43,7 +43,7 @@
 - **[Observation]** The log reports the graphics device as "AMD Liverpool (PS4)" with Vulkan 1.3 support through the RADV driver.
 - **[Observation]** The research environment in `PROJECT_STATUS.md` is Windows 10. The official requirements list Windows 11.
 - **[Observation]** The installed game folder contains `Engine`, `LEGOBatmanLotDK` and `LEGOBatmanLotDK.exe`. A folder (the screenshot does not say which) contains `Binaries`, `Content`, `Plugins` and `Programs`.
-- **[Hypothesis]** This layout, together with the debug path in the launcher (`BootstrapPackagedGame-Win64-Shipping.pdb`, see `2026-12-15-exe-header-review.md`), matches an Unreal Engine packaged game. No official source I read confirms the engine.
+- **[Observation]** This layout, together with the debug path in the launcher (`BootstrapPackagedGame-Win64-Shipping.pdb`, see `2026-12-15-exe-header-review.md`), matches an Unreal Engine packaged game. The engine was later confirmed as Unreal Engine 5 by Epic's developer interview (see section 1).
 
 ## 4. Comparison With PS4 Hardware
 
@@ -62,7 +62,7 @@ PS4 hardware figures below are widely documented general knowledge and have **no
 
 ## 5. What Is Still Unknown
 
-1. The engine, graphics API (DirectX 11 or 12, or other) and shader model the game requires. Neither the Steam page nor the news articles say.
+1. The exact Unreal Engine 5 version, and the graphics API (DirectX 11 or 12, or other) and shader model the game requires. Neither the Steam page nor the news articles say.
 2. Whether the minimum requirements reflect real measured needs or only a target.
 3. Which release date is correct.
 4. How the DRM behaves under a compatibility layer.

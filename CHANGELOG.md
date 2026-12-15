@@ -16,6 +16,19 @@ All notable project documentation and research updates will be recorded here.
 - Source code availability unknown.
 - No confirmed PS4 compatibility results.
 
+## [0.2.0] - 2026-12-15
+
+### Added
+- Feasibility note with the first OrbisDesk test observations (`reports/`).
+- Executable header review (read-only) (`reports/`).
+- Official game information and PC requirements (`reports/`).
+- Prototype roadmap (`docs/prototype-roadmap.md`).
+- Direction study: native port, alternative runtime, independent implementation (`docs/strategy-ps4-directions.md`).
+
+### Changed
+- Development direction: OrbisDesk is no longer the primary approach (see README).
+- Game engine recorded as Unreal Engine 5, confirmed by Epic's developer interview.
+
 ## Future Updates
 
 Research findings, documentation improvements, and verified milestones will be added here.
