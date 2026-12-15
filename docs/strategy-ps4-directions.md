@@ -30,7 +30,7 @@ Labels: **[Confirmed]** is stated by a source I read. **[Reported]** comes from 
 ### A. Native PS4 port (official style)
 
 - **What it needs:** the game's source code and project content (held by TT Games / Warner Bros. Games), an Unreal Engine 5 build with PS4 platform support, approved PS4 developer status, and Sony's development SDK.
-- **[Confirmed]** Unreal Engine 5 lists PS4 among its operating systems (Wikipedia infobox), and Epic keeps PS4 development documentation. That documentation is available only to developers with approved PS4 developer status who have accepted a console NDA (Epic documentation page). The engine's console code is not in the public repository.
+- **[Confirmed]** Unreal Engine 5 lists PS4 among its operating systems (Wikipedia infobox), and Epic keeps PS4 development documentation. That documentation is available only to developers with approved PS4 developer status who have accepted a console NDA (Epic documentation page).
 - **[Hypothesis, from background knowledge, not checked in this session]** Unreal Engine 5's headline features Nanite and Lumen are not available on PS4-class hardware, so a game built around them would need content rework. TT Games' article does not say whether this game uses them.
 - **Biggest blocker: access.** Source code, console engine code and the Sony SDK are not obtainable by an individual.
 - **Verdict:** the only path that could produce the real game, and it is closed to us.
