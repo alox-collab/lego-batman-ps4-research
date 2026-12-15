@@ -10,10 +10,10 @@
 
 ## Phase 2 — Public Information Research
 
-- [ ] Identify official game information.
+- [x] Identify official game information. (see `reports/2026-12-15-official-requirements.md`)
 - [ ] Collect publicly available technical documentation.
-- [ ] Identify the game engine if verifiable.
-- [ ] Research publicly documented platform requirements.
+- [ ] Identify the game engine if verifiable. (not stated in official sources found so far; see the same report)
+- [x] Research publicly documented platform requirements. (PC requirements collected; no PS4 version announced in the sources read)
 - [ ] Identify relevant technical references.
 
 ## Phase 3 — Technical Feasibility
