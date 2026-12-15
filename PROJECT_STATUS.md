@@ -21,9 +21,9 @@
 | Project description | Completed |
 | Initial README documentation | Prepared |
 | Research documentation | In progress |
-| Technical feasibility study | Pending |
+| Technical feasibility study | In progress (draft: `reports/2026-12-15-feasibility-note.md`) |
 | Source code investigation | Pending |
-| PS4 compatibility research | Pending |
+| PS4 compatibility research | In progress (first OrbisDesk test: blocked by missing Visual C++ runtime) |
 | Community collaboration | Pending |
 
 ## Research Principles
@@ -40,4 +40,4 @@ The availability of source code, technical documentation, and platform compatibi
 
 ## Last Updated
 
-2026-12-14
+2026-12-15
