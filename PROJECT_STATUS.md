@@ -23,7 +23,8 @@
 | Research documentation | In progress |
 | Technical feasibility study | In progress (draft: `reports/2026-12-15-feasibility-note.md`) |
 | Source code investigation | Pending |
-| PS4 compatibility research | In progress (first OrbisDesk test: blocked by missing Visual C++ runtime) |
+| PS4 compatibility research | In progress (first OrbisDesk test: blocked by the launcher's Visual C++ runtime check) |
+| OrbisDesk test runs | Paused (2026-12-15); see `reports/2026-12-15-feasibility-note.md` |
 | Community collaboration | Pending |
 
 ## Research Principles
