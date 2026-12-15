@@ -14,18 +14,13 @@ Can LEGO Batman: Legacy of the Dark Knight be made to run on PS4 through (a) a n
 
 ## 2. Findings
 
-### 2.1 Source code availability
-
-- **[Confirmed]** `README.md` and `PROJECT_STATUS.md` both list source code availability as "Unknown".
-- **[Hypothesis]** The source code is held by the developer and publisher and is not publicly available. No public source has been identified yet. This needs verification in Phase 2.
-
-### 2.2 What a native port requires
+### 2.1 What a native port requires
 
 - **[Hypothesis]** A native PS4 build needs the game's source code (or an equivalent licensed codebase) so it can be recompiled for the PS4 CPU, graphics API and operating system. A finished Windows `.exe` cannot be converted into a native PS4 program by community methods.
 - **[Hypothesis]** Official PS4 development tools are available only to licensed developers. Community homebrew toolchains (for example OpenOrbis) are meant for building new programs from source, not for converting existing commercial binaries. This should be checked against each toolchain's own documentation.
 - **[Hypothesis]** Without source code access, a community-led native port is not feasible.
 
-### 2.3 Compatibility layer route
+### 2.2 Compatibility layer route
 
 - **[Hypothesis]** Without source code, the only remaining way to run a Windows game on PS4 hardware is a compatibility layer (such as Wine). The project owner has decided not to rely on a third-party Windows emulator for the final goal, so this route is used here for **testing only**.
 
