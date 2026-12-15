@@ -40,7 +40,8 @@ Can LEGO Batman: Legacy of the Dark Knight be made to run on PS4 through (a) a n
 - **[Observation]** In every run, loading `bafunctions.dll` from the installer's temporary folder failed with status `c0000135` (a dependency was not found). Its effect on the installation is unknown.
 - **[Observation, owner-reported]** About 05:51 local time: the owner reported that the installer said the setup succeeded, and that the game still shows the same missing-component error. No screenshot of the installer's final screen or newer log was provided, so this is not independently verified.
 - **[Hypothesis]** The game's own check may look for the runtime in a place (for example a registry key or a system DLL) that the installer did not create under OrbisDesk, even though the installer reported success. Unconfirmed.
-- **[Not yet checked]** Whether `vcruntime140.dll` and `msvcp140.dll` exist in the `C:\windows\system32` folder of the OrbisDesk environment after the installation.
+- **[Not checked]** Whether `vcruntime140.dll` and `msvcp140.dll` exist in the `C:\windows\system32` folder of the OrbisDesk environment after the installation. The result was not reported before testing was paused.
+- **[Owner-reported]** About 07:35 local time: the OrbisDesk developer replied that they would not investigate further, and gave their opinion that the game is highly unlikely to run even if every issue were resolved. This is a third-party opinion, not a verified test result. The owner also paused testing for now.
 - **[Observation]** About 05:47 local time: `run-0019.log` shows `app_version=04.68 release=BETA-2`, so the update was installed. The installer ran, and `LEGOBatmanLotDK.exe` was launched twice afterwards. Both times it opened a dialog (class `#32770`) within about 75-90 ms and exited with status 9001, the same as with 04.56. The code locations that call the exit differ slightly from 04.56, but the meaning of that is unknown. The 04.68 release notes do not mention 32-bit support or the Visual C++ runtime.
 - **[Not yet tested]** Whether the game launches once the runtime requirement is satisfied by some other method.
 
@@ -54,6 +55,7 @@ Can LEGO Batman: Legacy of the Dark Knight be made to run on PS4 through (a) a n
 
 ## 5. Preliminary Conclusion
 
+- **[Observation]** Testing is paused. The only test so far stopped at the launcher's prerequisite check, so there is no evidence yet about whether the game itself could run.
 - **[Hypothesis]** A native community port is very unlikely to be feasible without source code access.
 - **[Hypothesis]** The game may also exceed the memory and graphics capabilities of PS4 hardware, even through a compatibility layer. This is unverified until the official requirements are collected.
 - No working result is claimed. This note will be updated as each open question is answered.
