@@ -40,14 +40,18 @@ Can LEGO Batman: Legacy of the Dark Knight be made to run on PS4 through (a) a n
 - **[Observation]** In every run, loading `bafunctions.dll` from the installer's temporary folder failed with status `c0000135` (a dependency was not found). Its effect on the installation is unknown.
 - **[Observation, owner-reported]** About 05:51 local time: the owner reported that the installer said the setup succeeded, and that the game still shows the same missing-component error. No screenshot of the installer's final screen or newer log was provided, so this is not independently verified.
 - **[Hypothesis]** The game's own check may look for the runtime in a place (for example a registry key or a system DLL) that the installer did not create under OrbisDesk, even though the installer reported success. Unconfirmed.
-- **[Not checked]** Whether `vcruntime140.dll` and `msvcp140.dll` exist in the `C:\windows\system32` folder of the OrbisDesk environment after the installation. The result was not reported before testing was paused.
+- **[Observation]** About 07:45 local time: a screen recording of the file manager showing `C:\windows\system32` (758 items) shows `vcruntime140.dll` (72 KB), `vcruntime140_1.dll` (92 KB) and `msvcp140.dll` (1.59 MB), all dated 12/15/2026 05:41. Related files such as `msvcp140_1.dll` and `msvcp140_2.dll` also appear in the list (read from low-resolution frames). So the runtime DLL files are present in this environment.
+- **[Observation]** Almost every DLL in that folder has the same date and time (12/15/2026 05:40-05:41), and a few files are dated 12/10/2026 11:29.
+- **[Hypothesis]** These runtime DLLs are part of OrbisDesk's own Wine-based file set, written when OrbisDesk was updated, and not files created by Microsoft's installer. The sizes (for example 1.59 MB for `msvcp140.dll`) also look different from Microsoft's own files, but this was not checked against a reference copy.
+- **[Observation, owner-reported]** About 07:48 local time: the owner reported that the Microsoft installer's final screen said the setup succeeded, and that the game still shows the same error.
+- **[Hypothesis]** Because the DLL files exist and the launcher still reports the runtime missing, the launcher is probably checking something other than the DLL files themselves, for example a registry entry or a file version that Microsoft's installer would normally record. Which one is not identified.
 - **[Owner-reported]** About 07:35 local time: the OrbisDesk developer replied that they would not investigate further, and gave their opinion that the game is highly unlikely to run even if every issue were resolved. This is a third-party opinion, not a verified test result. The owner also paused testing for now.
 - **[Observation]** About 05:47 local time: `run-0019.log` shows `app_version=04.68 release=BETA-2`, so the update was installed. The installer ran, and `LEGOBatmanLotDK.exe` was launched twice afterwards. Both times it opened a dialog (class `#32770`) within about 75-90 ms and exited with status 9001, the same as with 04.56. The code locations that call the exit differ slightly from 04.56, but the meaning of that is unknown. The 04.68 release notes do not mention 32-bit support or the Visual C++ runtime.
 - **[Not yet tested]** Whether the game launches once the runtime requirement is satisfied by some other method.
 
 ## 4. Open Questions
 
-1. Did the Visual C++ installer finish its installation, and where does it record the installation? Does the game's check look in a different place (for example the 64-bit registry view)? Ask the OrbisDesk developer, and record what the installer window shows after pressing Install.
+1. The runtime DLLs exist and the installer reported success, yet the launcher still reports the runtime as missing. What does the launcher's check look at (for example a registry entry or a file version), and does OrbisDesk provide it? The OrbisDesk developer declined to investigate; other OrbisDesk users may know.
 2. Which graphics API does the game require? Identify it from official sources.
 3. What are the official minimum memory and GPU requirements, compared with the roughly 6 GB RAM and 2.5 GB VRAM seen in the overlay?
 4. Is any official or public source code or SDK access available?
@@ -62,6 +66,6 @@ Can LEGO Batman: Legacy of the Dark Knight be made to run on PS4 through (a) a n
 
 ## 6. Next Steps
 
-- Run the installer again, press Install, and record exactly what its window shows at the end (screenshot). Then ask the OrbisDesk developer how runtime components should be installed.
+- Testing is paused. If it resumes, ask the wider OrbisDesk community how the Visual C++ runtime should be registered, and record the answer.
 - Collect the official system requirements (Phase 2).
 - Update this note and `PROJECT_STATUS.md` with confirmed findings.
