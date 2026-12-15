@@ -39,13 +39,19 @@ Can LEGO Batman: Legacy of the Dark Knight be made to run on PS4 through (a) a n
 - **[Observation]** OrbisDesk logs (`run-0016`, `run-0017`, `run-0018`; app version 04.56, release BETA-1) show a Wine-based environment: wineserver, `ntdll.dll`, a `Z:` drive, and a Vulkan driver reporting "AMD Liverpool (PS4)". The guest had about 5.2 GB of memory in total.
 - **[Observation]** In all three runs, `LEGOBatmanLotDK.exe` opened a standard dialog window (class `#32770`) within about 76-94 ms and then exited with status 9001. The exit callers are all inside `LEGOBatmanLotDK.exe`.
 - **[Hypothesis]** The missing-component dialog is therefore shown by the game's own executable, not by OrbisDesk's launcher. This corrects an earlier hypothesis in this note. The dialog text itself is not in the logs; it is only known from the owner's screenshot.
-- **[Observation]** In runs 0017 and 0018, `VC_redist.x64.exe` did start (a Windows Installer bootstrapper window appeared) but ended with a "Setup Failed" window text. The logs show `world_failed status=0xc0000225` for the 32-bit side, `compat32_probe native32=0`, and a failure to load `bafunctions.dll` (status `c0000135`, a missing dependency).
-- **[Hypothesis]** The redistributable installer is a 32-bit program that unpacks and runs 32-bit parts. OrbisDesk's 32-bit support may be missing or incomplete in this version, which would explain why the installer fails. Unconfirmed.
+- **[Observation]** In runs 0017 to 0019, `VC_redist.x64.exe` did start: its installer window ("Microsoft Visual C++ 2015-2022 Redistributable (x64) - 14.44.35211 Setup") was created and all its processes exited with status 0.
+- **[Observation]** The words "Setup Failed" and "Setup Successful" in the logs are text labels that the installer creates for all of its screens at start-up. They do not show the outcome. An earlier version of this note wrongly treated "Setup Failed" as a failure result; that was a misreading.
+- **[Observation]** The logs show `compat32_probe native32=0` and `world_failed status=0xc0000225`, but each `world_failed` is followed by a created 32-bit environment ("bridge world created status=0", "emulating i386"). So 32-bit programs do run in OrbisDesk. An earlier hypothesis that 32-bit support is missing is not supported by the logs.
+- **[Observation]** In every run, loading `bafunctions.dll` from the installer's temporary folder failed with status `c0000135` (a dependency was not found). Its effect on the installation is unknown.
+- **[Observation, owner-reported]** About 05:51 local time: the owner reported that the installer said the setup succeeded, and that the game still shows the same missing-component error. No screenshot of the installer's final screen or newer log was provided, so this is not independently verified.
+- **[Hypothesis]** The game's own check may look for the runtime in a place (for example a registry key or a system DLL) that the installer did not create under OrbisDesk, even though the installer reported success. Unconfirmed.
+- **[Not yet checked]** Whether `vcruntime140.dll` and `msvcp140.dll` exist in the `C:\windows\system32` folder of the OrbisDesk environment after the installation.
+- **[Observation]** About 05:47 local time: `run-0019.log` shows `app_version=04.68 release=BETA-2`, so the update was installed. The installer ran, and `LEGOBatmanLotDK.exe` was launched twice afterwards. Both times it opened a dialog (class `#32770`) within about 75-90 ms and exited with status 9001, the same as with 04.56. The code locations that call the exit differ slightly from 04.56, but the meaning of that is unknown. The 04.68 release notes do not mention 32-bit support or the Visual C++ runtime.
 - **[Not yet tested]** Whether the game launches once the runtime requirement is satisfied by some other method.
 
 ## 4. Open Questions
 
-1. Does OrbisDesk 04.56 BETA-1 support 32-bit programs, and how should the Visual C++ runtime be installed there? Check OrbisDesk's own documentation or community.
+1. Did the Visual C++ installer finish its installation, and where does it record the installation? Does the game's check look in a different place (for example the 64-bit registry view)? Ask the OrbisDesk developer, and record what the installer window shows after pressing Install.
 2. Which graphics API does the game require? Identify it from official sources.
 3. What are the official minimum memory and GPU requirements, compared with the roughly 6 GB RAM and 2.5 GB VRAM seen in the overlay?
 4. Is any official or public source code or SDK access available?
@@ -59,6 +65,6 @@ Can LEGO Batman: Legacy of the Dark Knight be made to run on PS4 through (a) a n
 
 ## 6. Next Steps
 
-- Find out whether OrbisDesk supports 32-bit installers and how runtime components are installed, then retry and record the result.
+- Run the installer again, press Install, and record exactly what its window shows at the end (screenshot). Then ask the OrbisDesk developer how runtime components should be installed.
 - Collect the official system requirements (Phase 2).
 - Update this note and `PROJECT_STATUS.md` with confirmed findings.
