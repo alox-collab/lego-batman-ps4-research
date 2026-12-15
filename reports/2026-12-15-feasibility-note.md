@@ -36,11 +36,16 @@ Can LEGO Batman: Legacy of the Dark Knight be made to run on PS4 through (a) a n
 - **[Observation]** Running `LEGOBatmanLotDK.exe` (417.50 KB) in OrbisDesk showed an error dialog stating that the **Microsoft Visual C++ 2015-2022 Redistributable (x64)** is required.
 - **[Observation]** The on-screen overlay at that moment showed: RAM 175 MB used of 6144 MB; VRAM 24 MB used of 2560 MB; CPU usage 1%; CPU temperature 75 °C; SOC temperature 70 °C; 765 threads.
 - **[Observation]** A drive `Z:` appears in the file manager, which suggests, but does not prove, that OrbisDesk runs a Wine-based layer.
-- **[Not yet tested]** Whether the game launches after the redistributable is installed.
+- **[Observation]** OrbisDesk logs (`run-0016`, `run-0017`, `run-0018`; app version 04.56, release BETA-1) show a Wine-based environment: wineserver, `ntdll.dll`, a `Z:` drive, and a Vulkan driver reporting "AMD Liverpool (PS4)". The guest had about 5.2 GB of memory in total.
+- **[Observation]** In all three runs, `LEGOBatmanLotDK.exe` opened a standard dialog window (class `#32770`) within about 76-94 ms and then exited with status 9001. The exit callers are all inside `LEGOBatmanLotDK.exe`.
+- **[Hypothesis]** The missing-component dialog is therefore shown by the game's own executable, not by OrbisDesk's launcher. This corrects an earlier hypothesis in this note. The dialog text itself is not in the logs; it is only known from the owner's screenshot.
+- **[Observation]** In runs 0017 and 0018, `VC_redist.x64.exe` did start (a Windows Installer bootstrapper window appeared) but ended with a "Setup Failed" window text. The logs show `world_failed status=0xc0000225` for the 32-bit side, `compat32_probe native32=0`, and a failure to load `bafunctions.dll` (status `c0000135`, a missing dependency).
+- **[Hypothesis]** The redistributable installer is a 32-bit program that unpacks and runs 32-bit parts. OrbisDesk's 32-bit support may be missing or incomplete in this version, which would explain why the installer fails. Unconfirmed.
+- **[Not yet tested]** Whether the game launches once the runtime requirement is satisfied by some other method.
 
 ## 4. Open Questions
 
-1. Does the game start after installing `vc_redist.x64.exe`, and what error appears next?
+1. Does OrbisDesk 04.56 BETA-1 support 32-bit programs, and how should the Visual C++ runtime be installed there? Check OrbisDesk's own documentation or community.
 2. Which graphics API does the game require? Identify it from official sources.
 3. What are the official minimum memory and GPU requirements, compared with the roughly 6 GB RAM and 2.5 GB VRAM seen in the overlay?
 4. Is any official or public source code or SDK access available?
@@ -54,6 +59,6 @@ Can LEGO Batman: Legacy of the Dark Knight be made to run on PS4 through (a) a n
 
 ## 6. Next Steps
 
-- Install the Visual C++ redistributable using Microsoft's official installer and record the result.
+- Find out whether OrbisDesk supports 32-bit installers and how runtime components are installed, then retry and record the result.
 - Collect the official system requirements (Phase 2).
 - Update this note and `PROJECT_STATUS.md` with confirmed findings.
