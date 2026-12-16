@@ -22,7 +22,7 @@ Labels: **[Confirmed]** is stated by a source I read. **[Reported]** comes from 
 | Source code | No access confirmed | Owner statement |
 | Copy protection on the PC build | Steam page lists Denuvo Anti-Tamper | [Confirmed] |
 | Console | Original ("FAT") PS4 (not Slim, not Pro), firmware 9.00, GoldHEN 2.4b18.7; exact CUH model number not available | Owner statement (final) |
-| Development machine | HP 2540p, Windows 10, 6 GB RAM; no hardware purchase planned | Owner statement |
+| Development machine | Windows 10, 6 GB RAM; no hardware purchase planned | Owner statement |
 
 ---
 
