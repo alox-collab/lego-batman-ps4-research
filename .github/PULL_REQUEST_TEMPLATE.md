@@ -1,4 +1,3 @@
-[PULL_REQUEST_TEMPLATE.md](https://github.com/user-attachments/files/36305029/PULL_REQUEST_TEMPLATE.md)
 ## Summary
 
 Describe the purpose of this pull request.
