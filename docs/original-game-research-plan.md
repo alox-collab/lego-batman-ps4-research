@@ -62,7 +62,8 @@ Everything is blocked at item 2 regardless of the work on items 1, 3 and 4. I wi
 | **G3** | **Memory ceiling test**: how much memory a program can really use on the FAT | Log | G1 | 50% |
 | **G4** | **Windows test program on PS4**: a trivial console program compiled by us for Windows, loaded by a small PE loader with a few emulated Windows functions | Program prints its result on the PS4 | G1; weeks of work | 15% |
 | **G5** | **D3D12 triangle through the Windows layer on PS4** | Video | G4 | 10% |
-| **G6** | **Requirement check on the owner's legitimate copy** (PC only, no modification): in Windows Task Manager and in the game's own settings, record RAM and GPU memory in use at the main menu and in play. This is plain measurement. | Screenshots | G0 | 90% once G0 exists |
+| **G6** | **Correction:** the earlier G6 (measuring the game on the owner's PC) cannot be done on the HP 2540p, which cannot run the game. Until a capable PC is available, G6 is a sourced collection of public measurements (see `docs/feasibility-evidence-and-authorization.md`). | Document | none | 90% |
+| **G6b** | **UE5 test program we package ourselves** (Epic licence), run through the Windows layer on the PS4 | Video, log | G4, a PC that can run the UE5 editor (someone else's) | 5% |
 | **G7** | **Decision point:** compare G2, G3 and G6. If the gap (RAM, GPU features) can be closed on paper, continue with G4 and G5. If not, record that closing it needs a different approach, such as G8. | A short report | G2, G3, G6 | n/a |
 | **G8** | **Original-data viewer** (activity 7): one original model, converted on the owner's machine from their own copy, displayed on the PS4 | Video | G0, a legal format study | 3–5% |
 
