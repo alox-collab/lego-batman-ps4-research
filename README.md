@@ -62,5 +62,3 @@ All trademarks and intellectual property belong to their respective owners.
 Community members interested in technical research, documentation, and responsible discussion are welcome.
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting contributions.
-
-OrbisDesk به‌عنوان یک محیط اجرای اولیه ارزیابی شد. به دلیل محدودیت‌های سازگاری و عملی، دیگر رویک LEGO Batman: Legacy of the Dark Knight روی PS4.
