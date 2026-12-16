@@ -36,7 +36,8 @@
 | ✅ | Console specification | Original PS4, firmware 9.00, GoldHEN 2.4b18.7 |
 | ✅ | Wine-on-PS4 feasibility report | Done ([report](reports/2026-12-16-wine-on-ps4-feasibility.md)) |
 | ✅ | Route decision | Primary: WinePS4. Backup: OrbisDesk ([decision](docs/route-decision.md)) |
-| 🔄 | **W1: probe programs run on the console** | **Next.** Measures usable memory, CPU features and Direct3D 12 availability |
+| ✅ | Execution plan and clean-install guide | Done ([plan](docs/execution-plan.md), [install and recovery](docs/clean-install-and-recovery.md)) |
+| 🔄 | **W1: probe programs run on the console** | **Next.** Install WinePS4, then run `wine-probe.exe`. Measures usable memory, CPU features and Direct3D 12 availability |
 | ⏳ | Contact the rights holders | Not started |
 | ⏸ | ps4-kit build workflow | Paused by decision; kept as fallback |
 | ⛔ | The real game running on PS4 | **Not achieved. No claim is made.** |
