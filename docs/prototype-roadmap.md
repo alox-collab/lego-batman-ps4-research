@@ -37,7 +37,7 @@ The first OrbisDesk test (see `reports/2026-12-15-feasibility-note.md`) showed t
 
 ## Track B: Native PS4 Prototypes
 
-**Tool: OpenOrbis PS4 Toolchain.**
+**Tool: OpenOrbis PS4 Toolchain, with the community `the-drk/ps4-kit` as a base (added 2026-12-15; [Reported], docs read, not run). M1 uses its prebuilt-in-CI test packages first.**
 - **[Confirmed]** It is an open-source toolchain for building PS4 homebrew without Sony's official SDK. It builds applications and libraries and can produce `.PKG` packages. Its samples include a `hello_world` template and an SDL2 sample. Host systems: Windows, Linux and macOS. It is licensed under GPLv3. (Project page and ConsoleMods wiki.)
 - **[Confirmed]** The ConsoleMods wiki describes it as a jailbreak-only SDK that needs no development hardware.
 - **[Reported]** The project page calls it beta. Its roadmap (as of the stored copy of the page) lists "finalized GPU rendering" as a future version item, so GPU rendering may be incomplete. This needs checking against the current documentation.

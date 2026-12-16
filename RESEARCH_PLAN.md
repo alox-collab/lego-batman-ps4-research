@@ -52,7 +52,7 @@
 Details are in `docs/prototype-roadmap.md`.
 
 - [x] Direction study: native port, alternative runtime and independent implementation compared (`docs/strategy-ps4-directions.md`).
-- [ ] Milestone M1: a measured native PS4 baseline (hello world with log, colour and rectangle with controller, memory and CPU measurements).
+- [ ] Milestone M1: a measured native PS4 baseline. M1a ps4-kit-test-pkg runs on the console (FW 9.00) with its log saved; M1b vulkan-test picture recorded; M1c benchmark and memory numbers in a report.
 - [ ] Track A (deprioritized, 2026-12-15): report the OrbisDesk installer problem; retest only if the project decides to return to it.
 - [ ] Track B: P0 — build and run the `hello_world` sample with the OpenOrbis PS4 Toolchain.
 - [ ] Track B: P1 — draw a colour and a rectangle on screen (SDL2 sample).

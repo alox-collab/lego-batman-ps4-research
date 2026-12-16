@@ -23,6 +23,7 @@ All notable project documentation and research updates will be recorded here.
 - Executable header review (read-only) (`reports/`).
 - Official game information and PC requirements (`reports/`).
 - Prototype roadmap (`docs/prototype-roadmap.md`).
+- Console recorded (PS4, firmware 9.00, GoldHEN). Strategy now builds on `the-drk/ps4-kit`; M1 redefined around its test packages; mw3-recomp added to the comparison.
 - Direction study: native port, alternative runtime, independent implementation (`docs/strategy-ps4-directions.md`).
 
 ### Changed
