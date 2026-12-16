@@ -21,7 +21,7 @@ Labels: **[Confirmed]** is stated by a source I read. **[Reported]** comes from 
 | Game minimum (PC) | 16 GB RAM, 4 GB GPU memory class, Intel Core i5-10600K class CPU | [Confirmed] (Steam page, see `reports/2026-12-15-official-requirements.md`) |
 | Source code | No access confirmed | Owner statement |
 | Copy protection on the PC build | Steam page lists Denuvo Anti-Tamper | [Confirmed] |
-| Console | Original ("FAT") PS4, firmware 9.00, GoldHEN | Owner statement |
+| Console | Original ("FAT") PS4 (not Slim, not Pro), firmware 9.00, GoldHEN 2.4b18.7; exact CUH model number not available | Owner statement (final) |
 | Development machine | HP 2540p, Windows 10, 6 GB RAM; no hardware purchase planned | Owner statement |
 
 ---
@@ -98,7 +98,7 @@ These packages were only reported tested on a PS4 Pro, so firmware 9.00 and your
 
 | Need | Why |
 |---|---|
-| Console model (CUH number) and GoldHEN version (firmware 9.00 is known) | Decides whether the ps4-kit packages can be expected to run |
+| Console specification (known: original PS4, firmware 9.00, GoldHEN 2.4b18.7; CUH number unavailable) | All tests assume the original model; the CUH number is no longer needed |
 | Results of M1 | Real memory, CPU and graphics limits |
 | A legitimately purchased copy of the PC game | Required for any study of its data formats; the current copy is not used for this |
 | Exact Unreal Engine version | Needed to read its data formats and to plan any engine work |

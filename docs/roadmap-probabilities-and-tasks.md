@@ -1,7 +1,7 @@
 # Roadmap: Success Estimates, Open-Source Survey and Tasks
 
 - **Date:** 2026-12-16
-- **Console (owner statement):** original ("FAT") PS4, firmware 9.00, GoldHEN
+- **Console (owner statement, final):** original ("FAT") PS4, firmware 9.00, GoldHEN 2.4b18.7. The CUH model number is not available and is not needed; every test assumes the original model.
 - **Goal (unchanged):** the most realistic way to a playable LEGO Batman experience on this console.
 - **Update 2026-12-16:** the primary plan is now `docs/original-game-research-plan.md`. Direction C in this document is the fallback. Gates G1 to G3 of the primary plan are the same as M0 to M4 here.
 
@@ -64,7 +64,7 @@ Four classes, as requested: (1) open-source code we can study or reuse under its
 
 | Milestone | Pass condition (evidence) | Needs | Estimate |
 |---|---|---|---|
-| **M0: console facts** | Photo of the console label (model CUH number), screenshot of System Information (firmware), GoldHEN version. | Console only | 99% |
+| **M0: console facts** | Done by owner statement: original PS4, firmware 9.00, GoldHEN 2.4b18.7. Optional: System Information screenshot to confirm. | Console only | done |
 | **M1: kit-test runs on your FAT** | `ps4-kit-test-pkg` built by GitHub Actions installs and runs; `/data/ps4-kit/kit-test.log` saved. | Laptop (browser, FTP) and console | 65% |
 | **M2: Vulkan picture on your FAT** | `vulkan-test` shows its picture; screen recording. | Same as M1 | 55% |
 | **M3: our own "hello triangle"** | A package we build (via GitHub Actions) with our own code shows a coloured shape moved by the controller. | M1, M2 | 40% |
@@ -79,12 +79,8 @@ M1 decides everything after it. If M1 fails on your console, we diagnose with th
 
 You do not need advanced knowledge. Do the tasks in order. Stop and send me what you see if anything is unclear.
 
-### Priority 1: collect console facts (console only, 10 minutes)
-1. On the PS4: **Settings > System > System Information**. Write down or photograph: model, system software version.
-2. Look at the label on the back or bottom of the console. Photograph the model number (it looks like CUH-1xxx). Original consoles are CUH-10xx, 11xx or 12xx.
-3. Note the GoldHEN version shown when GoldHEN loads (its menu or splash screen).
-4. Note free storage: **Settings > Storage**.
-5. **Send me:** the photos, the numbers and the GoldHEN version.
+### Priority 1: console facts (done)
+Owner statement: original PS4, firmware 9.00, GoldHEN 2.4b18.7. The CUH number is not available and is not needed. Optional: one screenshot of **Settings > System > System Information**, to confirm firmware 9.00 and storage.
 
 ### Priority 2: GitHub tasks (laptop, browser only, no downloads)
 1. Log in to GitHub. Open `https://github.com/the-drk/mw3-recomp` and click **Fork**.

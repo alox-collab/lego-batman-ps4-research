@@ -34,7 +34,7 @@ The project remains open and active. Next milestone: M1, a measured native PS4 b
 | OrbisDesk test runs | Closed as the primary approach (2026-12-15); results in `reports/2026-12-15-feasibility-note.md` |
 | Direction study (native port, alternative runtime, independent implementation) | Drafted (2026-12-15); see `docs/strategy-ps4-directions.md` |
 | Prototype roadmap | Drafted (2026-12-15); see `docs/prototype-roadmap.md` |
-| Console | Original (FAT) PS4, firmware 9.00, GoldHEN |
+| Console | Original (FAT) PS4, firmware 9.00, GoldHEN 2.4b18.7 (owner statement, final; CUH number not available) |
 | Primary plan | Original game on PS4 (`docs/original-game-research-plan.md`); a new LEGO-style game is the fallback only |
 | Milestone M1 (measured native PS4 baseline, via ps4-kit test packages built in GitHub Actions) | Pending |
 | Community collaboration | Pending |
