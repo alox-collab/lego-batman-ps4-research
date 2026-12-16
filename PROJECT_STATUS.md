@@ -36,6 +36,8 @@ The project remains open and active. Next milestone: M1, a measured native PS4 b
 | Prototype roadmap | Drafted (2026-12-15); see `docs/prototype-roadmap.md` |
 | Console | Original (FAT) PS4, firmware 9.00, GoldHEN 2.4b18.7 (owner statement, final; CUH number not available) |
 | Feasibility evidence and authorization | `docs/feasibility-evidence-and-authorization.md`: reviewers report over 10 GB video memory use even at low presets; Denuvo is the blocker only the rights holder can remove |
+| Build workflow (ps4-kit test packages) | Paused by owner decision 2026-12-16; kept as documented fallback |
+| Wine-on-PS4 feasibility | `reports/2026-12-16-wine-on-ps4-feasibility.md`: PCPS4, WinePS4 and OrbisDesk reviewed from their documentation; memory (about 1 GiB reported) and D3D12 are the first measurable gaps; probes in `tools/wine-probe/` |
 | Primary plan | Original game on PS4 (`docs/original-game-research-plan.md`); a new LEGO-style game is the fallback only |
 | Milestone M1 (measured native PS4 baseline, via ps4-kit test packages built in GitHub Actions) | Pending |
 | Community collaboration | Pending |

@@ -26,6 +26,7 @@ All notable project documentation and research updates will be recorded here.
 - Console recorded (PS4, firmware 9.00, GoldHEN). Strategy now builds on `the-drk/ps4-kit`; M1 redefined around its test packages; mw3-recomp added to the comparison.
 - Console specification finalised by the owner: original PS4, firmware 9.00, GoldHEN 2.4b18.7, CUH number unavailable.
 - Engineering assessment with public evidence, evidence criteria E1 to E6, authorization table and contact timing (`docs/feasibility-evidence-and-authorization.md`); gate G6 corrected, G6b added.
+- Wine-on-PS4 feasibility report, probe programs (`tools/wine-probe/`); ps4-kit build workflow paused.
 - Primary research plan for the original game, gated experiments G0 to G8, Claude-assisted workflow (`docs/original-game-research-plan.md`); Direction C is the fallback.
 - Roadmap with success estimates, open-source and mobile-port survey, milestones M0 to M5 and owner task list (`docs/roadmap-probabilities-and-tasks.md`); console recorded as original FAT PS4.
 - Direction study: native port, alternative runtime, independent implementation (`docs/strategy-ps4-directions.md`).
