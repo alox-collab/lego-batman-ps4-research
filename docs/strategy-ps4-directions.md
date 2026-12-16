@@ -21,7 +21,7 @@ Labels: **[Confirmed]** is stated by a source I read. **[Reported]** comes from 
 | Game minimum (PC) | 16 GB RAM, 4 GB GPU memory class, Intel Core i5-10600K class CPU | [Confirmed] (Steam page, see `reports/2026-12-15-official-requirements.md`) |
 | Source code | No access confirmed | Owner statement |
 | Copy protection on the PC build | Steam page lists Denuvo Anti-Tamper | [Confirmed] |
-| Console | PS4 on firmware 9.00 with GoldHEN (model base, Slim or Pro not yet stated) | Owner statement |
+| Console | Original ("FAT") PS4, firmware 9.00, GoldHEN | Owner statement |
 | Development machine | HP 2540p, Windows 10, 6 GB RAM; no hardware purchase planned | Owner statement |
 
 ---
@@ -70,6 +70,8 @@ Labels: **[Confirmed]** is stated by a source I read. **[Reported]** comes from 
 ---
 
 ## 4. Recommendation
+
+**Success estimates, an open-source and mobile-port survey, measurable milestones M0 to M5 and the task list for the owner are in `docs/roadmap-probabilities-and-tasks.md` (2026-12-16).** In short: the real game on the original PS4 is effectively 0%; Direction C on ps4-kit has about 65% for a working M1 prototype.
 
 **Strongest direction: C, built on ps4-kit and measured first.** Use the existing community base (ps4-kit on OpenOrbis) instead of writing a runtime from zero, measure what your console really gives a native program (memory, CPU, Vulkan), then decide how much of a LEGO-style game fits. The PC game is a design reference only. M1 results also decide whether B deserves a closer look.
 
