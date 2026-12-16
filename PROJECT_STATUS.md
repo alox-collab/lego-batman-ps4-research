@@ -7,11 +7,18 @@
 - Target Platform: PlayStation 4
 - Research Environment: Windows 10
 - Repository Visibility: Public
-- Source Code Availability: Unknown
+- Game Engine: Unreal Engine 5 (confirmed by Epic's developer interview; version not stated)
+- Source Code Availability: Unknown (no access confirmed)
 
 ## Current Phase
 
-**Phase 1 — Initial Research**
+**Phase 1 — Initial Research** (continuing)
+
+**Direction update (2026-12-15):** OrbisDesk is no longer the primary approach. The project is studying native-port and alternative-runtime paths; see `docs/strategy-ps4-directions.md`.
+
+**Parallel track: Prototype Track** (opened 2026-12-15, see `docs/prototype-roadmap.md`)
+
+The project remains open and active. Next milestone: M1, a measured native PS4 baseline (see the strategy document).
 
 ## Progress
 
@@ -24,7 +31,11 @@
 | Technical feasibility study | In progress (draft: `reports/2026-12-15-feasibility-note.md`) |
 | Source code investigation | Pending |
 | PS4 compatibility research | In progress (first OrbisDesk test: blocked by the launcher's Visual C++ runtime check) |
-| OrbisDesk test runs | Paused (2026-12-15); see `reports/2026-12-15-feasibility-note.md` |
+| OrbisDesk test runs | Closed as the primary approach (2026-12-15); results in `reports/2026-12-15-feasibility-note.md` |
+| Direction study (native port, alternative runtime, independent implementation) | Drafted (2026-12-15); see `docs/strategy-ps4-directions.md` |
+| Prototype roadmap | Drafted (2026-12-15); see `docs/prototype-roadmap.md` |
+| Console | Original (FAT) PS4, firmware 9.00, GoldHEN |
+| Milestone M1 (measured native PS4 baseline, via ps4-kit test packages built in GitHub Actions) | Pending |
 | Community collaboration | Pending |
 
 ## Research Principles

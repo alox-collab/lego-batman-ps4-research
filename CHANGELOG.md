@@ -16,6 +16,21 @@ All notable project documentation and research updates will be recorded here.
 - Source code availability unknown.
 - No confirmed PS4 compatibility results.
 
+## [0.2.0] - 2026-12-15
+
+### Added
+- Feasibility note with the first OrbisDesk test observations (`reports/`).
+- Executable header review (read-only) (`reports/`).
+- Official game information and PC requirements (`reports/`).
+- Prototype roadmap (`docs/prototype-roadmap.md`).
+- Console recorded (PS4, firmware 9.00, GoldHEN). Strategy now builds on `the-drk/ps4-kit`; M1 redefined around its test packages; mw3-recomp added to the comparison.
+- Roadmap with success estimates, open-source and mobile-port survey, milestones M0 to M5 and owner task list (`docs/roadmap-probabilities-and-tasks.md`); console recorded as original FAT PS4.
+- Direction study: native port, alternative runtime, independent implementation (`docs/strategy-ps4-directions.md`).
+
+### Changed
+- Development direction: OrbisDesk is no longer the primary approach (see README).
+- Game engine recorded as Unreal Engine 5, confirmed by Epic's developer interview.
+
 ## Future Updates
 
 Research findings, documentation improvements, and verified milestones will be added here.

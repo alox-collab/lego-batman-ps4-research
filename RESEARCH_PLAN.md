@@ -12,7 +12,7 @@
 
 - [x] Identify official game information. (see `reports/2026-12-15-official-requirements.md`)
 - [ ] Collect publicly available technical documentation.
-- [ ] Identify the game engine if verifiable. (not stated in official sources found so far; see the same report)
+- [x] Identify the game engine if verifiable. (Unreal Engine 5, confirmed by Epic's developer interview; exact version not stated; see `docs/strategy-ps4-directions.md`)
 - [x] Research publicly documented platform requirements. (PC requirements collected; no PS4 version announced in the sources read)
 - [ ] Identify relevant technical references.
 
@@ -44,6 +44,25 @@
 - [ ] Document unresolved questions.
 - [ ] Assess technical feasibility.
 - [ ] Decide whether further research is justified.
+
+(This phase stays open while the project is active. The decision above is made by the project owner, not by the current test results.)
+
+## Phase 7 — Prototype Track (ongoing)
+
+Details are in `docs/prototype-roadmap.md`.
+
+- [x] Direction study: native port, alternative runtime and independent implementation compared (`docs/strategy-ps4-directions.md`).
+- [ ] Milestone M1: a measured native PS4 baseline. M1a ps4-kit-test-pkg runs on the console (FW 9.00) with its log saved; M1b vulkan-test picture recorded; M1c benchmark and memory numbers in a report.
+- [ ] Track A (deprioritized, 2026-12-15): report the OrbisDesk installer problem; retest only if the project decides to return to it.
+- [ ] Track B: P0 — build and run the `hello_world` sample with the OpenOrbis PS4 Toolchain.
+- [ ] Track B: P1 — draw a colour and a rectangle on screen (SDL2 sample).
+- [ ] Track B: P2 — controller input.
+- [ ] Track B: P3 — tiny 2D brick-style prototype with original art.
+- [ ] Track B: P4 — simple 3D scene.
+- [ ] Track B: P5 — memory and frame-time budget table.
+- [ ] Track C: Choose an engine and set a PS4-like budget.
+- [ ] Track C: Build and optimize a small original brick-style level.
+- [ ] Track C: Share the game logic with the native prototype.
 
 ---
 

@@ -3,6 +3,7 @@
 - **Date:** 2026-12-15
 - **Status:** Draft, Phase 1 (Initial Research)
 - **Scope:** Initial feasibility assessment and first test observation
+- **Update (2026-12-15, evening):** OrbisDesk is no longer the primary approach. This note records what was observed; the current direction is in `docs/strategy-ps4-directions.md`.
 
 Each statement below is labeled **[Confirmed]**, **[Observation]** or **[Hypothesis]**, as required by the project rule in `RESEARCH_PLAN.md`.
 

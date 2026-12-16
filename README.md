@@ -30,6 +30,16 @@ The primary goal is to collect technical information, document findings, study p
 
 No successful port or compatibility result is claimed at this stage.
 
+## Development Direction Update
+
+OrbisDesk was evaluated as an initial execution environment. Due to compatibility and practical limitations, it is no longer considered the primary development approach.
+
+The project is now investigating alternative paths toward a native PS4 port, with particular focus on execution compatibility, engine architecture, and platform-specific development.
+
+The original objective remains unchanged: exploring the technical possibility of running LEGO Batman: Legacy of the Dark Knight on PS4.
+
+See `docs/strategy-ps4-directions.md` for the direction study and `docs/prototype-roadmap.md` for the prototype track.
+
 ## Repository Structure
 
 - `docs/` — Research documentation and technical notes.
@@ -62,3 +72,11 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting contributions.
 هدف، جمع‌آوری اطلاعات معتبر، مستندسازی، بررسی محدودیت‌های فنی و ایجاد بستری برای همکاری علاقه‌مندان است.
 
 این پروژه رسمی نیست و هیچ ارتباطی با سازندگان یا ناشران بازی ندارد.
+
+### به‌روزرسانی مسیر توسعه
+
+OrbisDesk به‌عنوان یک محیط اجرای اولیه ارزیابی شد. به دلیل محدودیت‌های سازگاری و عملی، دیگر رویکرد اصلی پروژه نیست.
+
+اکنون پروژه مسیرهای جایگزین برای رسیدن به یک پورت بومی (Native) روی PS4 را بررسی می‌کند؛ با تمرکز بر سازگاری اجرا، معماری موتور و توسعه مخصوص پلتفرم.
+
+هدف اصلی بدون تغییر باقی مانده است: بررسی امکان‌پذیری فنی اجرای LEGO Batman: Legacy of the Dark Knight روی PS4.

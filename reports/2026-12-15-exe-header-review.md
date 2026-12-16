@@ -73,7 +73,7 @@ There are no delay-loaded imports.
 ### Hypotheses (not verified)
 
 1. **This is a small launcher ("bootstrap") program, not the game itself.** Evidence: its size (417.5 KB), its name in the debug path, and its ability to start a child process. The real game is likely a separate, larger executable that has not been reviewed.
-2. **It is Unreal Engine's standard bootstrap program for packaged games.** The debug path name matches that program. If so, the game is probably built on Unreal Engine. This has not been checked against official information.
+2. **It is Unreal Engine's standard bootstrap program for packaged games.** The debug path name matches that program. If so, the game is probably built on Unreal Engine. *Update:* Epic's developer interview later confirmed that the game uses Unreal Engine 5 (see `2026-12-15-official-requirements.md`). Whether this file is Unreal's standard bootstrap program is still not verified.
 3. **The dialog comes from a prerequisite check:** the program tests whether the Visual C++ 2015-2022 x64 runtime is installed, probably through the registry and/or file versions, and shows the message box if the test fails. This is consistent with items 3 and 4 above and with the logs, but the exact test is not identified in this review.
 4. **The timestamp is not a real compile date.** The file contains a "reproducible build" entry in its debug data, and builds like that use a fixed or hash-based timestamp instead of the real date.
 5. **The high entropy of `.rsrc` is likely compressed resources such as images or icons.** The contents were not examined.
