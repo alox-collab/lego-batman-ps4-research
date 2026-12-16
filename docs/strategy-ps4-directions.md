@@ -71,6 +71,8 @@ Labels: **[Confirmed]** is stated by a source I read. **[Reported]** comes from 
 
 ## 4. Recommendation
 
+**Update 2026-12-16 (owner clarification):** the primary objective is the original game, not a new one. The primary plan is `docs/original-game-research-plan.md`; Direction C below is the fallback. The earlier wording "Strongest direction: C" reflects what is most achievable, not what the project is aiming at.
+
 **Success estimates, an open-source and mobile-port survey, measurable milestones M0 to M5 and the task list for the owner are in `docs/roadmap-probabilities-and-tasks.md` (2026-12-16).** In short: the real game on the original PS4 is effectively 0%; Direction C on ps4-kit has about 65% for a working M1 prototype.
 
 **Strongest direction: C, built on ps4-kit and measured first.** Use the existing community base (ps4-kit on OpenOrbis) instead of writing a runtime from zero, measure what your console really gives a native program (memory, CPU, Vulkan), then decide how much of a LEGO-style game fits. The PC game is a design reference only. M1 results also decide whether B deserves a closer look.

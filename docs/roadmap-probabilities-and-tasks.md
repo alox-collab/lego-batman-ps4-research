@@ -3,6 +3,7 @@
 - **Date:** 2026-12-16
 - **Console (owner statement):** original ("FAT") PS4, firmware 9.00, GoldHEN
 - **Goal (unchanged):** the most realistic way to a playable LEGO Batman experience on this console.
+- **Update 2026-12-16:** the primary plan is now `docs/original-game-research-plan.md`. Direction C in this document is the fallback. Gates G1 to G3 of the primary plan are the same as M0 to M4 here.
 
 Labels: **[Confirmed]** stated by a source I read. **[Reported]** from docs or articles I read but did not run or verify. **[Hypothesis]** my reasoning, not verified. **[Estimate]** my own judgement. Percentages are estimates, not measurements. They will be revised after M1.
 
