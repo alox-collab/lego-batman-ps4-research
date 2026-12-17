@@ -36,6 +36,7 @@
 | ✅ | Console specification | Original PS4, firmware 9.00, GoldHEN 2.4b18.7 |
 | ✅ | Wine-on-PS4 feasibility report | Done ([report](reports/2026-12-16-wine-on-ps4-feasibility.md)) |
 | ✅ | Route decision | Primary: WinePS4. Backup: OrbisDesk ([decision](docs/route-decision.md)) |
+| ✅ | GTA IV lessons: what applies to us and what does not | Done ([report](reports/2026-12-17-gta4-lessons.md)) |
 | ✅ | Execution plan and clean-install guide | Done ([plan](docs/execution-plan.md), [install and recovery](docs/clean-install-and-recovery.md)) |
 | 🔄 | **W1: probe programs run on the console** | **Next.** Install WinePS4, then run `wine-probe.exe`. Measures usable memory, CPU features and Direct3D 12 availability |
 | ⏳ | Contact the rights holders | Not started |
