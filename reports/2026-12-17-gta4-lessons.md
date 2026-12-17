@@ -1,5 +1,7 @@
 # What the GTA IV Work Shows for LEGO Batman on PS4
 
+> **Reference only.** GTA IV is a separate project (Project B) with its own repository. This page records knowledge borrowed from it. No GTA IV code or files are used here.
+
 - **Date:** 2026-12-17
 - **Sources read:** the READMEs and documents of `plastikman/gta4-ps4` (archived 2026-12-02), the OrbisDesk `docs/` folder (clone dated 2026-12-17), and the related-work notes in mw3-recomp. I **ran nothing**.
 - **Console of record:** original PS4, firmware 9.00, GoldHEN 2.4b18.7.

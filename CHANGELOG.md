@@ -27,6 +27,7 @@ All notable project documentation and research updates will be recorded here.
 - Console specification finalised by the owner: original PS4, firmware 9.00, GoldHEN 2.4b18.7, CUH number unavailable.
 - Engineering assessment with public evidence, evidence criteria E1 to E6, authorization table and contact timing (`docs/feasibility-evidence-and-authorization.md`); gate G6 corrected, G6b added.
 - Route decision (`docs/route-decision.md`): WinePS4 primary, OrbisDesk backup.
+- Steam Deck / Proton evidence report (`reports/2026-12-17-steam-deck-proton-evidence.md`); correction to the Denuvo statement in the primary plan.
 - GTA IV lessons report (`reports/2026-12-17-gta4-lessons.md`): recompiled port vs Wine route, draw-call and CPU numbers, OrbisDesk probe test.
 - Execution plan (primary WinePS4, backup OrbisDesk), clean install and recovery guide including the FTP-deletion warning (`docs/execution-plan.md`, `docs/clean-install-and-recovery.md`).
 - Wine-on-PS4 feasibility report, probe programs (`tools/wine-probe/`); ps4-kit build workflow paused.

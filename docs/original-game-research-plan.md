@@ -48,6 +48,8 @@ The real game is a big Windows program. Running it unchanged means supplying eve
 3. **Memory.** The minimum is 16 GB of PC RAM. The PS4 has 8 GB in total, and games get less than that. Paging to the hard disk is possible in theory and would be extremely slow. [Hypothesis]
 4. **GPU features.** PS4's GPU generation (GCN 1.1) with Mesa Vulkan may not provide what a UE5 D3D12 renderer needs. Not checked.
 
+**Update 2026-12-17:** the Steam Deck result (`reports/2026-12-17-steam-deck-proton-evidence.md`) shows Denuvo does not by itself stop the game under a Wine-based layer when a working Steam client runs inside it, so item 2 becomes "does the Steam client work inside a PS4 Wine environment". No bypass will be attempted.
+
 Everything is blocked at item 2 regardless of the work on items 1, 3 and 4. I will say this plainly rather than hide it, and I will keep looking for a legal route: for example, a DRM-free edition appearing, or the rights holders releasing a build.
 
 ---
